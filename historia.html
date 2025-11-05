@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Historia - Colegio COLSABI</title>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="img/aaa/logo.png" type="image/png">
+  <meta name="theme-color" content="#0a4ca3">
+
+  <style>
+    /* Ajustar imágenes de Historia y Fundadores */
+    .section#historia .media img {
+      width: 100%;
+      max-width: 350px;   /* mismo ancho */
+      height: 350px;      /* misma altura */
+      object-fit: cover;  /* recorta para que no se deformen */
+      border-radius: 12px;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header (igual que index) -->
+  <header class="header" id="header">
+  <div class="container header__wrap">
+    <a href="index.html" class="brand">
+      <img src="img/aaa/logo.png" alt="Logo colegio" class="brand__logo" />
+      <div class="brand__text">
+        <span class="brand__name">Colegio Nuestra Señora La Sabiduría</span>
+        <span class="brand__motto">Formando valores para la vida</span>
+      </div>
+    </a>
+
+    <!-- Botón hamburguesa (solo visible en móvil) -->
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+
+    <!-- Menú principal -->
+    <nav class="nav" id="nav">
+      <ul class="nav__list">
+        <li class="nav__item has-submenu">
+          <a href="index.html#inicio" class="nav__link">Inicio</a>
+          <ul class="submenu">
+            <li><a href="index.html#hijas-sabiduria" class="nav__link">Hijas de la Sabiduría</a></li>
+            <li><a href="index.html#identidades" class="nav__link">Nuestras Entidades</a></li>
+            <li><a href="index.html#nosotros" class="nav__link">Nosotros</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-submenu">
+          <a href="simbolos.html" class="nav__link">Símbolos</a>
+          <ul class="submenu">
+            <li><a href="simbolos.html#escudo" class="nav__link">Escudo</a></li>
+            <li><a href="simbolos.html#bandera" class="nav__link">Bandera</a></li>
+            <li><a href="simbolos.html#himnos" class="nav__link">Himnos</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-submenu">
+          <a href="convenios.html" class="nav__link">Convenios</a>
+          <ul class="submenu">
+            <li><a href="convenios.html#colegios" class="nav__link">Colegios</a></li>
+            <li><a href="convenios.html#universidades" class="nav__link">Universidades</a></li>
+            <li><a href="convenios.html#trasversales" class="nav__link">Trasversales</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-submenu">
+          <a href="COLSABI.html" class="nav__link">COLSABI</a>
+          <ul class="submenu">
+            <li><a href="COLSABI.html#mision-vision" class="nav__link">Misión y Visión</a></li>
+            <li><a href="COLSABI.html#equipo" class="nav__link">Equipo</a></li>
+            <li><a href="COLSABI.html#promociones" class="nav__link">Promociones</a></li>
+            <li><a href="COLSABI.html#instalaciones" class="nav__link">Instalaciones</a></li>
+          </ul>
+        </li>
+
+        <li class="nav__item has-submenu">
+          <a href="peahs.html" class="nav__link">PEAHS</a>
+          <ul class="submenu">
+            <li><a href="peahs.html#pastoral" class="nav__link">Pastoral</a></li>
+            <li><a href="peahs.html#proyectos" class="nav__link">Proyectos Transversales</a></li>
+            <li><a href="peahs.html#valores" class="nav__link">Valores</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item redes">
+          <a href="index.html#contacto" class="nav__link btn btn--sm">Contacto</a>
+          <div class="social-icons">
+            <a href="https://www.facebook.com/colsabi.acacias.7?locale=es_LA" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/colsabi_acacias/" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@colsabi.acacas?_t=ZS-90i3QU7od1M&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@rectoriacolsabiacacias5312" target="_blank"><i class="fab fa-youtube"></i></a>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+  <!-- Contenido Historia -->
+  <section class="section" id="historia">
+    <div class="container">
+      <h2 class="section__title center">Nuestros Fundadores</h2>
+
+      <!-- San Luis María -->
+      <div class="grid grid--2 reveal delay-2" style="margin-top:2rem;">
+        <div class="media">
+          <img src="img/fundadores/luis montfort.jpeg" alt="San Luís María Grignion de Montfort">
+        </div>
+        <div class="reveal">
+          <h3>San Luís María Grignion de Montfort</h3>
+          <p>
+            Fue un misionero itinerante, apasionado por la Sabiduría Eterna y Encarnada.
+            Nació en Montfort La Canne (Francia) el 31 de enero de 1673 en una familia cristiana de 18 hijos.
+            Se formó con los padres Jesuitas, destacándose por su amor a los pobres, su talento artístico y su devoción mariana.
+          </p>
+          <p>
+            A los 19 años ingresó al seminario de San Sulpicio en París, siendo ordenado sacerdote el 5 de julio de 1700.
+            Fundó tres congregaciones: Las Hijas de la Sabiduría, los Misioneros Montfortianos y los Hermanos de San Gabriel.
+            Falleció el 28 de abril de 1716 y fue canonizado el 20 de julio de 1947 por el Papa Pío XII.
+          </p>
+        </div>
+      </div>
+
+      <!-- María Luisa de Jesús Trichet -->
+      <div class="grid grid--2 reveal delay-2" style="margin-top:2rem;">
+        <div class="media">
+          <img src="img/fundadores/María Luisa de Jesús Trichet.jpg" alt="Beata María Luisa de Jesús Trichet">
+        </div>
+        <div class="reveal">
+          <h3>Beata María Luisa de Jesús Trichet</h3>
+          <p>
+            Nació en Poitiers (Francia) el 7 de mayo de 1684 en una familia cristiana.
+            Desde joven mostró su inclinación por la oración y el servicio.
+            Conoció a Montfort en 1701, iniciando una profunda amistad que la llevó a consagrarse a la vida religiosa.
+          </p>
+          <p>
+            A los 17 años se dedicó a servir a los pobres en el hospital de Poitiers.
+            El 2 de febrero de 1703 recibió de Montfort el hábito gris, convirtiéndose en la primera religiosa de las Hijas de la Sabiduría.
+            Fue beatificada por el Papa Juan Pablo II el 16 de mayo de 1993.
+          </p>
+        </div>
+      </div>
+
+      <!-- Congregación -->
+      <div class="reveal" style="margin-top:2rem;">
+        <h3>Congregación de las Hijas de la Sabiduría</h3>
+        <p>
+          Fundada el 2 de febrero de 1703 en Poitiers - Francia, por San Luís María Grignion de Montfort
+          y la Beata María Luisa de Jesús Trichet. Su misión es:
+          <em>"Buscar, contemplar, adquirir y revelar el amor de Cristo Sabiduría a la humanidad herida."</em>
+        </p>
+      </div>
+
+      <!-- Historia del colegio -->
+      <div class="grid grid--2 reveal delay-2" style="margin-top:2rem;">
+        <div class="media">
+          <img src="img/aaa/lasabiduria.jpg" alt="Primera sede del colegio">
+          <p>La primera sede del Colegio Nuestra Señora de la Sabiduría se encontraba en Villavicencio, Meta,
+             siendo fundada el 6 de agosto de 1905 por la congregación de las Hijas de la Sabiduría en el territorio colombiano.</p>
+        </div>
+        <div class="media">
+          <img src="img/historia2.jpg" alt="Estudiantes y docentes en los primeros años">
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Reseña Histórica -->
+<section class="section" id="resena">
+  <div class="container center">
+    <h2 class="section__title center">Reseña Histórica</h2>
+
+    <!-- Imagen -->
+    <div class="media" style="margin: 2rem 0;">
+      <img src="img/aaa/sabiduria3.jpg" alt="Reseña histórica del colegio">
+    </div>
+
+    <!-- Texto debajo de la imagen -->
+    <div class="reveal">
+      <p>
+        El Colegio Nuestra Señora de la Sabiduría, de Acacías-Meta, fue fundado el 3 de diciembre de 1947,
+        por la Superiora Provincial de aquella época, la Hermana <strong>Inés du Sacre Coeur</strong> (Francesa),
+        quien quiso responder a la petición hecha por el Padre <strong>Henri Daniels</strong>
+        (Sacerdote Misionero Montfortiano S.M.M), párroco de Acacías, quien quería confiar a las Hnas. de la Sabiduría
+        la educación de la infancia y la juventud Acacireña; ya que no existía ninguna institución educativa católica
+        por ese entonces.
+      </p>
+      <p>
+        Las Hnas. Fundadoras fueron: <strong>La Hna. María Inés de San José</strong> (Superiora),
+        <strong>la Hna. Celina María de Jesús</strong> (maestra) y <strong>la Hna. Rosa de Santa María</strong>.
+        Las Hermanas se alojaron en la antigua casa cural comprada a los padres Montfortianos por $7.000,
+        a pesar de que estaba en condiciones precarias tras dos años de desuso.
+      </p>
+      <p>
+        El 11 de febrero de 1948, después de intensos trabajos de reparación, el colegio abrió sus puertas
+        a 75 estudiantes, de los cuales 10 eran internas, utilizando solo dos salones de clase para tres cursos.
+        La imagen de Nuestra Señora de la Sabiduría fue entronizada en un lugar especial y el Padre de Montfort
+        fue proclamado titular del colegio que originalmente se llamó <strong>Colegio San Luis María de Montfort</strong>,
+        pero en 1956 cambió a <strong>Nuestra Señora de la Sabiduría</strong>.
+      </p>
+      <p>
+        El colegio guía su ritmo de crecimiento tanto en la parte académica como en la pastoral,
+        pues las Hnas. además de atender a las clases y el internado participan en la vida de la parroquia.
+        En 1952 el colegio inicia el bachillerato. En 1976, el colegio comenzó a admitir niños en la secundaria
+        y en 1978 se graduaron los primeros bachilleres en grado once. En 1983 se celebró la primera promoción
+        de bachilleres comerciales.
+      </p>
+      <p>
+        Actualmente, el Colegio Nuestra Señora de la Sabiduría celebra 77 años desde su fundación.
+        Es una institución privada dirigida por la Congregación religiosa Hijas de la Sabiduría, que ofrece
+        educación en jornada única basada en el proyecto Humano-Cristiano, inspirado en el Evangelio
+        y el pensamiento pedagógico de los fundadores.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- Footer (igual que index) -->
+  <footer class="footer">
+    <div class="container footer__wrap">
+      <!-- Dirección -->
+      <div class="contact-info">
+        <h4 class="contact-title"><i class="fas fa-location-dot"></i> Dirección</h4>
+        <ul class="contact">
+          <li><a href="tel:3138533557"><i class="fas fa-house-chimney"></i> Carrera 16 No. 13-42 B. Centro</a></li>
+          <li><a href="tel:3163936294"><i class="fas fa-phone-flip"></i> Acacias - Meta - Colombia </a></li>
+        </ul>
+      </div>
+
+      <!-- Teléfonos -->
+      <div class="contact-info">
+        <h4 class="contact-title"><i class="fas fa-phone-volume"></i> Teléfonos</h4>
+        <ul class="contact">
+          <li><a href="tel:3138533557"><i class="fas fa-mobile-screen-button"></i> 313 853 3557</a></li>
+          <li><a href="tel:3163936294"><i class="fas fa-phone-flip"></i> 316 393 6294</a></li>
+        </ul>
+      </div>
+
+      <!-- Correos -->
+      <div class="contact-info">
+        <h4 class="contact-title"><i class="fas fa-envelope-circle-check"></i> Correos electrónicos</h4>
+        <ul class="contact">
+          <li><a href="mailto:sabiduria.acacias@colsabi.edu.co"><i class="fas fa-envelope-open-text"></i> sabiduria.acacias@colsabi.edu.co</a></li>
+          <li><a href="mailto:gestion.directiva@colsabi.edu.co"><i class="fas fa-mail-bulk"></i> gestion.directiva@colsabi.edu.co</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copy -->
+    <div class="copy">
+      <i class="fas fa-copyright"></i> Colegio Nuestra Señora de la Sabiduría
+    </div>
+  </footer>
+
+  <!-- Botón subir -->
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
